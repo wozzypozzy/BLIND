@@ -4,7 +4,7 @@
 
 ---
 
-In Singleplayer Tarkov, bots are not affected by flashlights. To simulate this, BLIND checks your active weapon/helmet tactical lights and applies an exposure-scaled accuracy and recoil effect to bots in the visible beam. Exposure is based on beam alignment, distance, and line of sight. The effect fades with distance and is strongest close to the light. This is only applied by the player; bot flashlights do not apply these effects to you or other bots.
+In Singleplayer Tarkov, bots are not affected by flashlights. To simulate this, BLIND checks your active weapon/helmet tactical lights and applies an exposure-scaled accuracy and recoil effect to bots in the visible beam. Exposure is based on beam alignment, distance, and line of sight. The effect fades with distance and is strongest the closer a bot is to the light. This is only applied by the player; bot flashlights do not apply these effects to you or other bots.
 
 In a future update, I'll look into applying similar exposure-scaled effects for flashbangs as well.
 
