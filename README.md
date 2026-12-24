@@ -1,6 +1,6 @@
 ![BLIND](assets/BLINDGithubBanner.png)
 
-### Flashlight exposure effects for bots in SPT 5.0.
+### A client-side mod bringing flashlight exposure effects for bots in SPT.
 
 ---
 
