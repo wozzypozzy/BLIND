@@ -44,6 +44,6 @@ When enabled, the overlay reports whether a raid world was detected, how many we
 
 Light state refresh is internal and fixed at 0.5 seconds. Bot exposure checks are processed one player per frame instead of scanning all bots in one periodic batch. BLIND uses a reusable non-allocating raycast buffer for obstruction checks and does not check bots outside the current beam cone.
 
-Shot deviation is applied to the direction supplied to ballistics shot creation only while an AI firearm shot is being constructed, without changing the bot's look direction or visible recoil offset. The active raid world is captured from the game-start callback; BLIND does not poll the scene with repeated global object searches in menus. Enabled spot lights determine exposure; Unity light intensity values are not used to suppress the effect.
+Shot deviation is applied to the direction supplied to ballistics shot creation only while a bot's gunshot is being constructed, without changing the bot's look direction or visible recoil offset. The active raid world is captured from the game-start callback; BLIND does not poll the scene with repeated global object searches in menus. Enabled spot lights determine exposure; Unity light intensity values are not used to suppress the effect.
 
-The aim and recoil hooks use game internals; changes to the game or other mods that replace bot aiming behavior may affect compatibility.
+The aim and recoil hooks use game internals. Changes to the game or other mods that replace bot aiming behavior may affect compatibility.
